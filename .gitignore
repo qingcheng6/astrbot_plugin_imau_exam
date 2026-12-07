@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env*
+.local/
+*.imauauth
+*.key
+*.pem
+*.db
+*.sqlite*
+*.log

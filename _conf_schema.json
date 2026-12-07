@@ -1,0 +1,7 @@
+{
+  "manager_username": {"description": "可管理教务绑定的 AstrBot WebUI 用户名", "type": "string", "default": ""},
+  "max_age_hours": {"description": "超过此小时数提示考试快照可能过期", "type": "int", "default": 7},
+  "developer_auth_backup": {"description": "开发者认证备份（需要 HTTPS 或已配置的容器内回环管理通道）", "type": "bool", "default": false},
+  "allow_loopback_management": {"description": "允许回环管理连接（通过可信 SSH 隧道使用）", "type": "bool", "default": false},
+  "trusted_loopback_proxy_peer": {"description": "仅在控制台端口只发布至宿主机回环且通过可信 SSH 转发时，填写实测的 Docker 网桥对端 IP。留空仅允许容器内部回环。", "type": "string", "default": ""}
+}

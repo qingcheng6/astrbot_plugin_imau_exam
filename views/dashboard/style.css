@@ -1,0 +1,17 @@
+:root{color-scheme:light dark;font-family:system-ui,sans-serif}
+body{margin:0;background:Canvas;color:CanvasText}
+main{max-width:48rem;margin:1rem auto;padding:1rem}
+section{padding:1rem;margin:0 0 1rem;border:1px solid GrayText;border-radius:.75rem}
+h1{font-size:1.7rem} h2{font-size:1.15rem;margin:0 0 .7rem}
+p{line-height:1.5}
+#qr{width:min(220px,100%);height:auto;background:white;padding:.4rem;border-radius:.35rem}
+.actions,form{display:flex;flex-wrap:wrap;gap:.65rem}
+label{display:grid;gap:.35rem;min-width:12rem}
+label:has(input[type="checkbox"]){display:flex;align-items:center}
+button,input:not([type="checkbox"]),select{min-height:42px;padding:.35rem .6rem;font:inherit;border:1px solid GrayText;border-radius:.3rem;box-sizing:border-box}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.35rem 1rem;margin:0}
+dd{margin:0;overflow-wrap:anywhere}
+.entry{padding:.45rem 0;border-bottom:1px solid GrayText;overflow-wrap:anywhere}
+.entry:last-child{border-bottom:0}
+[hidden]{display:none!important}
+@media(max-width:520px){main{padding:.75rem} section{padding:.75rem} label{width:100%}}

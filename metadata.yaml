@@ -1,0 +1,10 @@
+name: astrbot_plugin_imau_exam_qr
+display_name: 教务考试助手
+version: v0.2.4
+author: IMAU-ExamSync
+desc: 内蒙古农业大学个人教务考试扫码登录、查询与通知。
+astrbot_version: ">=4.29.4"
+views:
+  - name: dashboard
+    title: 教务考试助手
+    target: plugin_page

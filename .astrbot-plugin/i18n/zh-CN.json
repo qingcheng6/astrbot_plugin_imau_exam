@@ -1,0 +1,8 @@
+{
+  "views": {
+    "dashboard": {"title": "教务考试助手"}
+  },
+  "pages": {
+    "dashboard": {"title": "教务考试助手"}
+  }
+}

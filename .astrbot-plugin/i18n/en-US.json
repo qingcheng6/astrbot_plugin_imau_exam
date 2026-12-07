@@ -1,0 +1,8 @@
+{
+  "views": {
+    "dashboard": {"title": "Exam Assistant"}
+  },
+  "pages": {
+    "dashboard": {"title": "Exam Assistant"}
+  }
+}

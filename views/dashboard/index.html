@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>教务考试助手</title><link rel="stylesheet" href="./style.css"></head>
+<body><main>
+<h1>教务考试助手</h1>
+<section id="preview" hidden><h2>待正式切换</h2><p id="preview-message"></p></section>
+<section><h2>教务扫码登录</h2><p id="binding" aria-live="polite">正在加载</p>
+<div id="qr-box" hidden><img id="qr" width="220" height="220" alt="学校官方扫码登录二维码"><p>请使用微信或企业微信扫码，在官方界面确认。</p></div>
+<p id="status" role="status"></p>
+<div class="actions"><button id="start" disabled>获取登录二维码</button><button id="cancel" hidden>取消等待</button>
+<button id="logout" hidden>退出登录</button><button id="sync" disabled>立即同步</button></div></section>
+<section><h2>服务概览</h2><dl id="overview"></dl></section>
+<section><h2>采集与消息设置</h2>
+<form id="settings">
+<label><input name="enabled" type="checkbox"> 自动采集</label>
+<label>采集间隔 <select name="hours"><option value="1">1 小时</option><option value="3">3 小时</option><option value="6">6 小时</option><option value="12">12 小时</option><option value="24">24 小时</option></select></label>
+<label><input name="notify_changes" type="checkbox"> 考试变动通知</label>
+<label><input name="notify_auth" type="checkbox"> 认证失效及恢复通知</label>
+<label>本人 QQ UID <input name="owner_uid" inputmode="numeric" autocomplete="off"></label>
+<label>QQ 平台实例 ID <input name="platform_id" autocomplete="off"></label>
+<label><input name="notify" type="checkbox"> 向上述 QQ 的私聊发送主动通知</label>
+<button type="submit">保存设置</button><p id="saved" role="status"></p>
+</form></section>
+<section><h2>当前考试安排</h2><div id="exams"></div></section>
+<section><h2>最近考试变化</h2><div id="events"></div></section>
+<section><h2>最近同步记录</h2><div id="history"></div></section>
+<section id="auth-backup" hidden><h2>开发者认证备份</h2>
+<dl><dt>认证建立</dt><dd id="auth-established">—</dd><dt>最近验证</dt><dd id="auth-verified">—</dd></dl>
+<p>请单独保管加密备份和口令。学校会话过期后需重新扫码。</p>
+<label>备份口令 <input id="backup-password" type="password" autocomplete="new-password" maxlength="256"></label>
+<label>选择认证备份文件 <input id="backup-file" type="file" accept=".imauauth"></label>
+<div class="actions"><button id="verify-auth" type="button">验证当前认证</button><button id="export-auth" type="button">导出加密认证</button><button id="import-auth" type="button">导入并验证</button></div>
+<p id="backup-status" role="status"></p></section>
+<section><h2>本地考试数据</h2><button id="clear" type="button">清除本地考试数据</button>
+<div id="confirm" hidden><p>此操作会退出登录并永久删除本地考试快照、变更与通知记录。采集和消息设置仍会保留。</p>
+<div class="actions"><button id="confirm-clear" type="button">确认清除</button><button id="abort-clear" type="button">取消</button></div></div>
+</section></main><script type="module" src="./app.js"></script></body></html>
